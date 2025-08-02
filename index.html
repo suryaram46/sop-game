@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🧼 Soap Slide - Relaxing Snake Game</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="ui-overlay">
+            <div class="score-display">
+                <div class="score">Bubbles: <span id="current-score">0</span></div>
+                <div class="high-score">Best: <span id="high-score">0</span></div>
+            </div>
+        </div>
+        
+        <canvas id="gameCanvas"></canvas>
+        
+        <div class="game-over-screen" id="gameOverScreen">
+            <div class="game-over-content">
+                <h2>Soap Slipped! 🧼</h2>
+                <p>Bubbles Collected: <span id="final-score">0</span></p>
+                <p>Best Run: <span id="final-high-score">0</span></p>
+                <button id="playAgainBtn" class="play-button">Slide Again</button>
+            </div>
+        </div>
+        
+        <div class="start-screen" id="startScreen">
+            <div class="start-content">
+                <h1>🧼 Soap Slide</h1>
+                <p>Guide your slippery soap bar through the bathroom tiles</p>
+                <div class="controls-info">
+                    <p><strong>Desktop:</strong> Arrow Keys</p>
+                    <p><strong>Mobile:</strong> Swipe to Turn</p>
+                </div>
+                <div class="game-rules">
+                    <p>🫧 Collect bubbles to grow longer</p>
+                    <p>🚫 Avoid dirty spots and your own lather</p>
+                    <p>🧘 Relax and slide smoothly</p>
+                </div>
+                <button id="startBtn" class="play-button">Start Sliding</button>
+            </div>
+        </div>
+        
+        <div class="mobile-controls" id="mobileControls">
+            <div class="control-row">
+                <button id="upBtn" class="control-btn">↑</button>
+            </div>
+            <div class="control-row">
+                <button id="leftBtn" class="control-btn">←</button>
+                <button id="rightBtn" class="control-btn">→</button>
+            </div>
+            <div class="control-row">
+                <button id="downBtn" class="control-btn">↓</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="game.js"></script>
+</body>
+</html>
